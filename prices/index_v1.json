@@ -1,0 +1,295 @@
+{
+  "version": 1,
+  "ethereum": {
+    "block": 26679992,
+    "hash": "0xbc7002de2f893cad2dcbfedef92c2df33b9bf127089a62c784c015d9b73ced32",
+    "timestamp": 1797870935
+  },
+  "assets": {
+    "ETH": {
+      "USD": [
+        {
+          "source": "chainlink",
+          "pair": "ETHUSD",
+          "proxy": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1577836800,
+          "end": 1609459200,
+          "path": "chainlink/ETH/USD-2020.csv.gz",
+          "sha256": "08cde70d63012c4ed523b089f983dbf9d13ed691afbb275e4a4b2a4342b12186",
+          "rows": 4994,
+          "size": 40524
+        },
+        {
+          "source": "chainlink",
+          "pair": "ETHUSD",
+          "proxy": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1609459200,
+          "end": 1640995200,
+          "path": "chainlink/ETH/USD-2021.csv.gz",
+          "sha256": "2ff69f4be53e7338db43a7a1610b0120f649da7aecb8971369d8a85ce2c131d2",
+          "rows": 8751,
+          "size": 83537
+        },
+        {
+          "source": "chainlink",
+          "pair": "ETHUSD",
+          "proxy": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1640995200,
+          "end": 1672531200,
+          "path": "chainlink/ETH/USD-2022.csv.gz",
+          "sha256": "5a4bcaae8b9a835a8a5853e089c054e1cfb1e37bc83712fa859e5b4874b74f19",
+          "rows": 8757,
+          "size": 78024
+        },
+        {
+          "source": "chainlink",
+          "pair": "ETHUSD",
+          "proxy": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1672531200,
+          "end": 1704067200,
+          "path": "chainlink/ETH/USD-2023.csv.gz",
+          "sha256": "9195c59128ad0a61a773a6c98e364d16a51f1a4b119ff08dedfdd0f227066de9",
+          "rows": 8760,
+          "size": 71944
+        },
+        {
+          "source": "chainlink",
+          "pair": "ETHUSD",
+          "proxy": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1704067200,
+          "end": 1735689600,
+          "path": "chainlink/ETH/USD-2024.csv.gz",
+          "sha256": "a1cdbc08ba08a389a232f333b29428eecb978c0364d43ce0ec5997fcafe2343c",
+          "rows": 8779,
+          "size": 76738
+        },
+        {
+          "source": "chainlink",
+          "pair": "ETHUSD",
+          "proxy": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1735689600,
+          "end": 1767225600,
+          "path": "chainlink/ETH/USD-2025.csv.gz",
+          "sha256": "fa7651b75c3653f331fe9d8fc1732506e026a74864bc1243e743662c0d1a83db",
+          "rows": 8739,
+          "size": 76246
+        },
+        {
+          "source": "chainlink",
+          "pair": "ETHUSD",
+          "proxy": "0x5f4eC3Df9cbd43714FE2740f5E3616155c5b8419",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1767225600,
+          "end": 1798761600,
+          "path": "chainlink/ETH/USD-2026.csv.gz",
+          "sha256": "54181c903999355d1a0aa04b6db77bfee70ee53d279e7f887ecc04b0ac419fe5",
+          "rows": 8492,
+          "size": 76473
+        }
+      ]
+    },
+    "BTC": {
+      "USD": [
+        {
+          "source": "chainlink",
+          "pair": "BTCUSD",
+          "proxy": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1546300800,
+          "end": 1577836800,
+          "path": "chainlink/BTC/USD-2019.csv.gz",
+          "sha256": "ae8077036cb82cbd1c66633aaed0a48da9b5b0b0f63f57ba5c7cac816a37c50b",
+          "rows": 505,
+          "size": 3736
+        },
+        {
+          "source": "chainlink",
+          "pair": "BTCUSD",
+          "proxy": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1577836800,
+          "end": 1609459200,
+          "path": "chainlink/BTC/USD-2020.csv.gz",
+          "sha256": "36e5ff3f338c81f63587ae69758dbc190768f78165d6e479e50b8aef8a2ba88a",
+          "rows": 6122,
+          "size": 55831
+        },
+        {
+          "source": "chainlink",
+          "pair": "BTCUSD",
+          "proxy": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1609459200,
+          "end": 1640995200,
+          "path": "chainlink/BTC/USD-2021.csv.gz",
+          "sha256": "c41ab04a59499729d5abe136c49cf8d591cde508fa40d65b1707f0dfdd7e0073",
+          "rows": 8745,
+          "size": 88627
+        },
+        {
+          "source": "chainlink",
+          "pair": "BTCUSD",
+          "proxy": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1640995200,
+          "end": 1672531200,
+          "path": "chainlink/BTC/USD-2022.csv.gz",
+          "sha256": "5a94e1c812438cff3e9e1049728542e643749cfa7219505e1215ccb8c9184b77",
+          "rows": 8756,
+          "size": 81339
+        },
+        {
+          "source": "chainlink",
+          "pair": "BTCUSD",
+          "proxy": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1672531200,
+          "end": 1704067200,
+          "path": "chainlink/BTC/USD-2023.csv.gz",
+          "sha256": "2b5a0c37759f872b7c67133595966d3726f566609e433693bf1688880fd60052",
+          "rows": 8760,
+          "size": 77031
+        },
+        {
+          "source": "chainlink",
+          "pair": "BTCUSD",
+          "proxy": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1704067200,
+          "end": 1735689600,
+          "path": "chainlink/BTC/USD-2024.csv.gz",
+          "sha256": "87fcc8338d9a038e41f0dedf28fb4a7c0d73d4a6927f364fc97018b2a33a1d95",
+          "rows": 8772,
+          "size": 83164
+        },
+        {
+          "source": "chainlink",
+          "pair": "BTCUSD",
+          "proxy": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1735689600,
+          "end": 1767225600,
+          "path": "chainlink/BTC/USD-2025.csv.gz",
+          "sha256": "99a0c127b03480cd69a5b2c4c5d44d6dd3939a46d9b269b7ae4a7a4d15cc3759",
+          "rows": 8731,
+          "size": 81511
+        },
+        {
+          "source": "chainlink",
+          "pair": "BTCUSD",
+          "proxy": "0xF4030086522a5bEEa4988F8cA5B36dbC97BeE88c",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1767225600,
+          "end": 1798761600,
+          "path": "chainlink/BTC/USD-2026.csv.gz",
+          "sha256": "ef4667d78e4dda010a13552bfd43e9cbf822a0b8d19cd49630f1eea11670740b",
+          "rows": 8492,
+          "size": 83502
+        }
+      ]
+    },
+    "SOL": {
+      "USD": [
+        {
+          "source": "chainlink",
+          "pair": "SOLUSD",
+          "proxy": "0x4ffC43a60e009B551865A93d232E33Fce9f01507",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1609459200,
+          "end": 1640995200,
+          "path": "chainlink/SOL/USD-2021.csv.gz",
+          "sha256": "3c64f0104ddae467dd583febe1390b5a0cd495c55787b38e9db5d99ab264480d",
+          "rows": 504,
+          "size": 4725
+        },
+        {
+          "source": "chainlink",
+          "pair": "SOLUSD",
+          "proxy": "0x4ffC43a60e009B551865A93d232E33Fce9f01507",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1640995200,
+          "end": 1672531200,
+          "path": "chainlink/SOL/USD-2022.csv.gz",
+          "sha256": "9caacfa7e6e3c6ee327c9911e8bbdb0a4b3a5459f246f6fa3af0cba3812f7b92",
+          "rows": 1862,
+          "size": 16241
+        },
+        {
+          "source": "chainlink",
+          "pair": "SOLUSD",
+          "proxy": "0x4ffC43a60e009B551865A93d232E33Fce9f01507",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1672531200,
+          "end": 1704067200,
+          "path": "chainlink/SOL/USD-2023.csv.gz",
+          "sha256": "c9954136b68085d7de6a75295a2468b26b0fccb63394eb5bf4767eabf9e168da",
+          "rows": 1543,
+          "size": 13158
+        },
+        {
+          "source": "chainlink",
+          "pair": "SOLUSD",
+          "proxy": "0x4ffC43a60e009B551865A93d232E33Fce9f01507",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1704067200,
+          "end": 1735689600,
+          "path": "chainlink/SOL/USD-2024.csv.gz",
+          "sha256": "45c5397457fec7547ba2ebd6eedc378b23f0d519112e74ce0c945eed53f0bd01",
+          "rows": 1620,
+          "size": 14504
+        },
+        {
+          "source": "chainlink",
+          "pair": "SOLUSD",
+          "proxy": "0x4ffC43a60e009B551865A93d232E33Fce9f01507",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1735689600,
+          "end": 1767225600,
+          "path": "chainlink/SOL/USD-2025.csv.gz",
+          "sha256": "aa923548b6c7164071a9af9729fd5981f1b765601bf4397229c880517afe64b5",
+          "rows": 1458,
+          "size": 13236
+        },
+        {
+          "source": "chainlink",
+          "pair": "SOLUSD",
+          "proxy": "0x4ffC43a60e009B551865A93d232E33Fce9f01507",
+          "interval": 3600,
+          "price_type": "asof",
+          "start": 1767225600,
+          "end": 1798761600,
+          "path": "chainlink/SOL/USD-2026.csv.gz",
+          "sha256": "ee7cc72798200a4578d944b5f85bd6fb5cc4f59ca87240312a2e0476f5d2a6d4",
+          "rows": 934,
+          "size": 8565
+        }
+      ]
+    }
+  }
+}
